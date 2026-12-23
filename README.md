@@ -14,12 +14,12 @@
 
 # :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [DeadPerimeter v1.0.0](https://github.com/MasterCruelty/DeadPerimeter/releases/tag/v1.0.0) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-2. 💪 Opened PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-3. 🎉 Merged PR [#28](https://github.com/MasterCruelty/travel-maps/pull/28) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
-4. 💪 Opened PR [#28](https://github.com/MasterCruelty/travel-maps/pull/28) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
-5. 🎉 Merged PR [#26](https://github.com/MasterCruelty/travel-maps/pull/26) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
-6. 💪 Opened PR [#26](https://github.com/MasterCruelty/travel-maps/pull/26) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
+1. 💪 Opened PR [#59](https://github.com/MasterCruelty/DeadPerimeter/pull/59) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+2. 🎉 Merged PR [#58](https://github.com/MasterCruelty/DeadPerimeter/pull/58) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+3. 💪 Opened PR [#58](https://github.com/MasterCruelty/DeadPerimeter/pull/58) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+4. 🎉 Merged PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+5. 🚀 Published release [DeadPerimeter v1.0.0](https://github.com/MasterCruelty/DeadPerimeter/releases/tag/v1.0.0) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+6. 💪 Opened PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
 7. 🎉 Merged PR [#25](https://github.com/MasterCruelty/travel-maps/pull/25) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
 8. 💪 Opened PR [#25](https://github.com/MasterCruelty/travel-maps/pull/25) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
 9. 🎉 Merged PR [#24](https://github.com/MasterCruelty/travel-maps/pull/24) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
