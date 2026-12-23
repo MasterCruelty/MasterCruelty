@@ -14,14 +14,14 @@
 
 # :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#59](https://github.com/MasterCruelty/DeadPerimeter/pull/59) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-2. 💪 Opened PR [#59](https://github.com/MasterCruelty/DeadPerimeter/pull/59) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-3. 🎉 Merged PR [#58](https://github.com/MasterCruelty/DeadPerimeter/pull/58) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-4. 💪 Opened PR [#58](https://github.com/MasterCruelty/DeadPerimeter/pull/58) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-5. 🎉 Merged PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-6. 🚀 Published release [DeadPerimeter v1.0.0](https://github.com/MasterCruelty/DeadPerimeter/releases/tag/v1.0.0) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-7. 💪 Opened PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
-8. 💪 Opened PR [#25](https://github.com/MasterCruelty/travel-maps/pull/25) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
-9. 🎉 Merged PR [#24](https://github.com/MasterCruelty/travel-maps/pull/24) in [MasterCruelty/travel-maps](https://github.com/MasterCruelty/travel-maps)
+1. 🎉 Merged PR [#60](https://github.com/MasterCruelty/DeadPerimeter/pull/60) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+2. 💪 Opened PR [#60](https://github.com/MasterCruelty/DeadPerimeter/pull/60) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+3. 🎉 Merged PR [#59](https://github.com/MasterCruelty/DeadPerimeter/pull/59) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+4. 💪 Opened PR [#59](https://github.com/MasterCruelty/DeadPerimeter/pull/59) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+5. 🎉 Merged PR [#58](https://github.com/MasterCruelty/DeadPerimeter/pull/58) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+6. 💪 Opened PR [#58](https://github.com/MasterCruelty/DeadPerimeter/pull/58) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+7. 🎉 Merged PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+8. 🚀 Published release [DeadPerimeter v1.0.0](https://github.com/MasterCruelty/DeadPerimeter/releases/tag/v1.0.0) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
+9. 💪 Opened PR [#57](https://github.com/MasterCruelty/DeadPerimeter/pull/57) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
 10. 🎉 Merged PR [#56](https://github.com/MasterCruelty/DeadPerimeter/pull/56) in [MasterCruelty/DeadPerimeter](https://github.com/MasterCruelty/DeadPerimeter)
 <!--END_SECTION:activity-->
